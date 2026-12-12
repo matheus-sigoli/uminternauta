@@ -1,5 +1,7 @@
 # uminternauta
 
+> Vai assumir o projeto? Comece por [docs/PASSAGEM.md](docs/PASSAGEM.md).
+
 Acervo aberto de jingles e material de campanhas eleitorais, organizado por país, eleição e candidato.
 Versão 2: Next.js, mapa do acervo, dial do tempo, busca, player contínuo e três idiomas (PT, EN, ES).
 
