@@ -56,9 +56,17 @@ const pt = {
     },
     colecaoAbrir: "Abrir coleção",
     colecaoEmPreparo: "Em preparação",
-    canalTitulo: "O acervo também está no YouTube",
-    canalTexto: "Vídeos sobre memória política, campanhas e eleições no canal @UIAcervista.",
-    canalAcao: "Abrir o canal no YouTube",
+    criadores: {
+      titulo: "Quem faz o acervo",
+      acervoPapel: "Criador e curador do acervo",
+      acervoTexto:
+        "O uminternauta pesquisa, reúne e organiza os jingles e o material de campanha publicados aqui. No canal @UIAcervista, ele publica vídeos sobre memória política, campanhas e eleições.",
+      acervoAcao: "Abrir o canal no YouTube",
+      devPapel: "Desenvolvimento do site",
+      devTexto: "Projetou e desenvolveu esta versão do site: o mapa, o dial, o player, a busca e os três idiomas.",
+      devAcao: "Ver o GitHub",
+      fotoAlt: "Matheus Sigoli",
+    },
   },
   mapa: {
     titulo: "Mapa do acervo",
@@ -228,9 +236,17 @@ const en: Dicionario = {
     },
     colecaoAbrir: "Open collection",
     colecaoEmPreparo: "In preparation",
-    canalTitulo: "The archive is also on YouTube",
-    canalTexto: "Videos about political memory, campaigns and elections on the @UIAcervista channel.",
-    canalAcao: "Open the YouTube channel",
+    criadores: {
+      titulo: "The people behind the archive",
+      acervoPapel: "Creator and curator of the archive",
+      acervoTexto:
+        "uminternauta researches, gathers and organises the jingles and campaign material published here. On the @UIAcervista channel, he posts videos about political memory, campaigns and elections.",
+      acervoAcao: "Open the YouTube channel",
+      devPapel: "Website development",
+      devTexto: "Designed and built this version of the site: the map, the dial, the player, the search and the three languages.",
+      devAcao: "See the GitHub profile",
+      fotoAlt: "Matheus Sigoli",
+    },
   },
   mapa: {
     titulo: "Archive map",
@@ -394,9 +410,17 @@ const es: Dicionario = {
     },
     colecaoAbrir: "Abrir colección",
     colecaoEmPreparo: "En preparación",
-    canalTitulo: "El archivo también está en YouTube",
-    canalTexto: "Videos sobre memoria política, campañas y elecciones en el canal @UIAcervista.",
-    canalAcao: "Abrir el canal de YouTube",
+    criadores: {
+      titulo: "Quién hace el archivo",
+      acervoPapel: "Creador y curador del archivo",
+      acervoTexto:
+        "uminternauta investiga, reúne y organiza los jingles y el material de campaña publicados aquí. En el canal @UIAcervista publica videos sobre memoria política, campañas y elecciones.",
+      acervoAcao: "Abrir el canal de YouTube",
+      devPapel: "Desarrollo del sitio",
+      devTexto: "Diseñó y desarrolló esta versión del sitio: el mapa, el dial, el reproductor, la búsqueda y los tres idiomas.",
+      devAcao: "Ver el GitHub",
+      fotoAlt: "Matheus Sigoli",
+    },
   },
   mapa: {
     titulo: "Mapa del archivo",

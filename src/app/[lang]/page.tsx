@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import fotoMatheus from "@/assets/matheus-sigoli.webp";
 import { Dial } from "@/components/Dial";
+import { Icone } from "@/components/Icone";
 import { MapaAcervo } from "@/components/mapa/MapaAcervo";
 import { BotaoAcaso } from "@/components/player/Botoes";
 import type { TipoItem } from "@/data/tipos";
@@ -121,12 +124,53 @@ export default async function Inicio({ params }: Props) {
         </ul>
       </section>
 
-      <section className="canal" aria-labelledby="titulo-canal">
-        <h2 id="titulo-canal">{t.home.canalTitulo}</h2>
-        <p>{t.home.canalTexto}</p>
-        <a href={site.youtube} target="_blank" rel="noopener noreferrer" className="botao botao--primario">
-          {t.home.canalAcao}
-        </a>
+      <section className="criadores" aria-labelledby="titulo-criadores">
+        <h2 id="titulo-criadores" className="criadores__titulo">
+          {t.home.criadores.titulo}
+        </h2>
+
+        <article className="criador criador--acervo" aria-labelledby="nome-acervo">
+          <p className="criador__papel">{t.home.criadores.acervoPapel}</p>
+          <h3 id="nome-acervo" className="criador__nome" translate="no">
+            {site.nome}
+          </h3>
+          <p className="criador__texto">{t.home.criadores.acervoTexto}</p>
+          <a href={site.youtube} target="_blank" rel="noopener noreferrer" className="botao botao--primario">
+            <Icone nome="externo" />
+            {t.home.criadores.acervoAcao}
+          </a>
+        </article>
+
+        <article className="criador criador--dev" aria-labelledby="nome-dev">
+          <Image
+            src={fotoMatheus}
+            alt={t.home.criadores.fotoAlt}
+            className="criador__foto"
+            sizes="(max-width: 720px) 40vw, 240px"
+            placeholder="blur"
+          />
+          <div className="criador__dados">
+            <p className="criador__papel">{t.home.criadores.devPapel}</p>
+            <h3 id="nome-dev" className="criador__nome criador__nome--menor">
+              {site.desenvolvedor.nome}
+            </h3>
+            <p className="criador__texto">{t.home.criadores.devTexto}</p>
+            <a
+              href={site.desenvolvedor.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="criador__link"
+              aria-label={`${t.home.criadores.devAcao}: ${site.desenvolvedor.nome}`}
+            >
+              <Icone nome="externo" />
+              <span>
+                github.com/
+                <wbr />
+                <span className="sem-quebra">{site.desenvolvedor.usuario}</span>
+              </span>
+            </a>
+          </div>
+        </article>
       </section>
     </>
   );

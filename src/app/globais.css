@@ -183,7 +183,7 @@ main {
   padding-bottom: var(--entre-secoes);
 }
 
-main:has(> .canal:last-child) {
+main:has(> .criadores:last-child) {
   padding-bottom: 0;
 }
 
@@ -826,34 +826,105 @@ main:has(> .canal:last-child) {
 }
 
 /* --------------------------------------------------------------------------
-   Canal
+   Quem faz o acervo
    -------------------------------------------------------------------------- */
 
-.canal {
+.criadores {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: var(--gap);
-  row-gap: 24px;
-  align-items: end;
+  row-gap: clamp(32px, 4vw, 56px);
   margin-top: var(--entre-secoes);
   padding: clamp(56px, 8vw, 112px) var(--margem);
   background: var(--chao-3);
 }
 
-.canal h2 {
+.criadores__titulo {
+  grid-column: 1 / -1;
+}
+
+.criador {
+  display: grid;
+  gap: 20px;
+  align-content: start;
+  justify-items: start;
+}
+
+.criador--acervo {
   grid-column: 1 / 8;
 }
 
-.canal p {
-  grid-column: 1 / 7;
+.criador--dev {
+  grid-column: 8 / -1;
+  grid-template-columns: minmax(120px, 200px) 1fr;
+  align-items: start;
+  column-gap: 24px;
+  padding: 24px;
+  border-radius: 24px;
+  background: var(--chao-2);
+}
+
+.criador__papel {
+  font-size: var(--t-pequeno);
+  font-weight: 600;
+  color: var(--tinta-2);
+}
+
+.criador__nome {
+  font-size: max(3rem, var(--t-display));
+  font-stretch: 118%;
+  line-height: 0.88;
+  letter-spacing: -0.05em;
+  color: var(--lampada);
+}
+
+.criador__nome--menor {
+  font-size: var(--t-titulo);
+  color: var(--tinta);
+}
+
+.criador__texto {
+  max-width: 46ch;
   font-size: var(--t-grande);
   line-height: 1.4;
 }
 
-.canal .botao {
-  grid-column: 9 / -1;
-  grid-row: 1 / 3;
-  justify-self: end;
+.criador--dev .criador__texto {
+  font-size: var(--t-corpo);
+  line-height: 1.5;
+}
+
+.criador__dados {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+
+.criador__foto {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.criador__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  font-weight: 700;
+  color: var(--lampada);
+}
+
+.sem-quebra {
+  white-space: nowrap;
+}
+
+.criador__link svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
 }
 
 /* --------------------------------------------------------------------------
@@ -1681,7 +1752,9 @@ main:has(> .canal:last-child) {
   }
 
   .faixa-dial__texto,
-  .dial {
+  .dial,
+  .criador--acervo,
+  .criador--dev {
     grid-column: 1 / -1;
   }
 
@@ -1750,7 +1823,7 @@ main:has(> .canal:last-child) {
   .colecao,
   .texto-corrido,
   .candidato,
-  .canal {
+  .criadores {
     display: grid;
     grid-template-columns: 1fr;
     row-gap: 12px;
@@ -1759,19 +1832,21 @@ main:has(> .canal:last-child) {
   .colecao > *,
   .texto-corrido > *,
   .candidato > *,
-  .canal > * {
+  .criadores > * {
     grid-column: 1 / -1 !important;
     grid-row: auto !important;
   }
 
-  .canal .botao {
-    justify-self: start;
-    margin-top: 12px;
-  }
 
   .colecao__acao,
   .colecao__estado {
     margin-top: 0;
+  }
+
+  .criador--dev {
+    grid-template-columns: 112px 1fr;
+    column-gap: 16px;
+    padding: 16px;
   }
 
   .dial__leitura {
